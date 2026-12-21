@@ -1,0 +1,26 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*
+*secret*
+
+# Databases and backups — never commit
+*.sql
+*.sqlite
+*.db
+*.bak
+*.backup
+*.zip
+*.tar
+*.tar.gz
+
+# Owner/private notes
+PUBLISH-NOTES.txt
+
+# Local tooling
+node_modules/
+.DS_Store
+*.log
